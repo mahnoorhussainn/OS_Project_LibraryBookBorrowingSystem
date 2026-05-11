@@ -1,6 +1,7 @@
 # OS_Project_LibraryBookBorrowingSystem
 
 Library Book Borrowing SystemThis project is a Library Management System implemented in C that addresses the classic Reader-Writer problem in concurrent computing. It demonstrates how to manage shared resources among multiple threads using POSIX synchronization primitives to ensure data consistency.
+
 🚀 Features
 ConcurrentReading: Up to 10 reader threads can access library data simultaneously. 
 Exclusive Writing: Up to 3 writer threads (Librarians) have exclusive access for modifying records to prevent data race conditions.  
@@ -25,6 +26,8 @@ Writer Access: Writers must acquire the write_mutex before performing any add, r
 
 📝 Implementation Modules
 init_library() / cleanup_library(): Handles resource allocation and deallocation.  load_books_from_file() / save_books_to_file(): Manages file I/O operations.  add_book(), remove_book(), modify_book(): Core writer-only operations.  display_books(): A thread-safe function for readers to view inventory. 
+
+
 Contributors (Section BS(CS)-4J)
 23K-0613 Muhammad Ahsan Bari
 23K-0535 Mahnoor Hussain
